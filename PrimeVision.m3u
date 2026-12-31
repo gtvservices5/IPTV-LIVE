@@ -150,11 +150,8 @@ http://40.160.24.52/FXM/index.m3u8
 #EXTINF:-1 tvg-id="FXX.HD.us2" tvg-name="FXX Network USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hd/fxx-hd-us.png" tvg-language="en" group-title="International/Premium",FXX Network USA 
 http://23.237.104.106:8080/USA_FXX/index.m3u8
 
-#EXTINF:-1 tvg-id="FYI.Channel.HD.us2" tvg-name="FYI Network USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hd/fyi-hd-us.png" tvg-language="en",FYI Network USA 
-http://206.212.244.63/78/index.m3u8
-
 #EXTINF:-1 tvg-id="Freeform.HD.us2" tvg-name="Freeform USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/freeform-us.png" tvg-language="en" group-title="Entertainment/General",Freeform USA 
-http://206.212.244.63/69/index.m3u8
+https://sxcce.dpdns.org/live/31922.m3u8
 
 #EXTINF:-1 tvg-id="Hallmark.Channel.HD.us2" tvg-name="Hallmark Channel USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hallmark-channel-us.png" tvg-language="en" group-title="Drama/Lifestyle",Hallmark Channel USA 
 http://206.212.244.63/84/index.m3u8
@@ -166,28 +163,25 @@ http://206.212.244.63/85/index.m3u8
 http://206.212.244.63/86/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.East.us2" tvg-name="HBO USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hd/hbo-hd-us.png" tvg-language="en" group-title="Movies",HBO USA
-http://tvsen7.aynascope.net/hbo/index.m3u8
+https://sxcce.dpdns.org/live/32209.m3u8
 
 #EXTINF:-1 tvg-id="HBO2.HD.us2" tvg-name="HBO Hits USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hbo-hits-us.png" tvg-language="en" group-title="Movies",HBO Hits USA
-http://tvsen7.aynascope.net/hbo2/index.m3u8
+https://sxcce.dpdns.org/live/32208.m3u8
 
 #EXTINF:-1 tvg-id="HBO.Comedy.HD.us2" tvg-name="HBO Comedy USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hbo-comedy-us.png" tvg-language="en" group-title="Movies",HBO Comedy USA
 http://23.237.104.106:8080/USA_HBO_COMEDY/index.m3u8
 
 #EXTINF:-1 tvg-id="HBO.Signature.HD.us2" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hbo-drama-us.png" group-title="Movies", HBO Drama USA
-https://tvpass.org/live/HBOSignatureEast/sd|Referer=https://tvpass.org/
+https://sxcce.dpdns.org/live/35449.m3u8
 
 #EXTINF:-1 tvg-id="HBO.Zone.HD.us2" tvg-name="HBO Movies USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hbo-movies-us.png" tvg-language="en" group-title="Movies",HBO Movies USA
-http://23.237.104.106:8080/USA_HBO_ZONE/index.m3u8
+https://sxcce.dpdns.org/live/2221.m3u8
 
 #EXTINF:-1 tvg-id="National.Geographic.HD.us2" tvg-name="National Geographic USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hd/national-geographic-hd-us.png" tvg-language="en" group-title="Documentary/Knowledge",National Geographic USA 
-http://198.58.104.90:8989/natgeo/index.m3u8
+https://sxcce.dpdns.org/live/31890.m3u8
 
 #EXTINF:-1 tvg-id="National.Geographic.Wild.HD.us2" tvg-name="National Geographic Wild USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/hd/national-geographic-wild-hd-us.png" tvg-language="en" group-title="Documentary/Knowledge",National Geographic Wild USA 
-http://198.58.104.90:8989/natgeowild/index.m3u8
-
-#EXTINF:-1 tvg-id="ION.Television.HD.us2" tvg-name="ION Television USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ion-television-us.png" tvg-language="en" group-title="Entertainment/General",ION Television USA 
-http://23.237.104.106:8080/USA_ION/index.m3u8
+https://sxcce.dpdns.org/live/31889.m3u8
 
 #EXTINF:-1 tvg-id="ION.Plus.us2" tvg-name="ION Plus Television USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ion-plus-us.png" tvg-language="en" group-title="Entertainment/General",ION Plus Television USA
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8
@@ -242,23 +236,20 @@ https://sxcce.dpdns.org/live/32186.m3u8
 #EXTINF:-1 tvg-id="Yes.Network.us2" tvg-name="Yes Network USA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/yes-network-us.png" group-title="Sports",Yes Network USA
 http://40.160.24.55/YES_NETWORK/index.m3u8
 
-#EXTINF:-1 tvg-id="BBC.Two.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-two-uk.png" group-title="Lifestyle/Entertainment",BBC Two UK
-https://n-5-1.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_two/live.livx/playlist.m3u8
-
 #EXTINF:-1 tvg-id="BBC.ALBA.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-alba-uk.png" group-title="Lifestyle/Entertainment",BBC Alba UK
-https://cdn.stmify.com/bbc/stream/BBC_ALBA/hevc_iptv_mse_v0.mpd
+https://sxcce.dpdns.org/live/34085.m3u8
 
-#EXTINF:-1 tvg-id="Cartoon.Netwrk.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoon-network-uk.png" group-title="Kids/Teens",Cartoon Network CEE
-http://193.33.39.108:9007/play/a00l
+#EXTINF:-1 tvg-id="Cartoon.Netwrk.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoon-network-uk.png" group-title="Kids/Teens",Cartoon Network UK
+https://sxcce.dpdns.org/live/2256.m3u8
 
-#EXTINF:-1 tvg-id="491620" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png" group-title="Kids/Teens",Cartoonito CEE
-http://193.33.39.108:9019/play/a00t
+#EXTINF:-1 tvg-id="Cartoonito.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/cartoonito-uk.png" group-title="Kids/Teens",Cartoonito UK
+https://sxcce.dpdns.org/live/34318.m3u8
 
 #EXTINF:-1 tvg-id="CBBC.HD.uk" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-cbbc-uk.png" group-title="Kids/Teens",CBBC UK
-https://cdn.stmify.com/bbc/stream/CBBC/hevc_iptv_mse_v0.mpd
+https://sxcce.dpdns.org/live/2283.m3u8
 
 #EXTINF:-1 tvg-id="CBeebies.HD.uk" tvg-name="CBeebies UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/bbc-cbeebies-uk.png" group-title="Kids/Teens",CBeebies UK
-https://cdn.stmify.com/bbc/stream/CBEEBIES/hevc_iptv_mse_v0.mpd
+https://sxcce.dpdns.org/live/33294.m3u8
 
 #EXTINF:-1 tvg-id="NickelodeonHD.uk" tvg-name="Nickelodeon UK" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/nick-uk.png" group-title="Kids/Teens",Nickelodeon UK
 https://sxcce.dpdns.org/live/164256.m3u8
