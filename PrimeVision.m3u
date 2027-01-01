@@ -12,9 +12,6 @@ https://sxcce.dpdns.org/live/30482.m3u8
 #EXTINF:-1 tvg-id="DELUXE.MUSIC.de" tvg-name="Deluxe Music Deutschland" tvg-logo="https://i.imgur.com/E65GQN9.png" group-title="Musik",Deluxe Music Deutschland
 https://sxcce.dpdns.org/live/30527.m3u8
 
-#EXTINF:-1 tvg-id="Nickelodeon.HD.my" tvg-name="Nickelodeon Malaysia" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/nick-uk.png" group-title="Kids/Teens",Nickelodeon Malaysia
-https://sxcce.dpdns.org/live/34474.m3u8
-
 #EXTINF:-1 tvg-id="Cartoon.Network.(HD).sg" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/Cartoon_Network_2010_logo.svg/960px-Cartoon_Network_2010_logo.svg.png" group-title="Animation;Kids" user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36",Cartoon Network Asia Singapore
 #EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 https://cdn4.skygo.mn/live/disk1/Cartoon_Network/HLSv3-FTA/Cartoon_Network.m3u8
