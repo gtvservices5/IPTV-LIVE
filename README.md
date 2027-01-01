@@ -1,5 +1,5 @@
 # IPTV-LIVE 🎬📺
-Free IPTV M3U playlists with US live TV channels.  
+Free IPTV M3U playlists with live TV channels from 4 different countries.  
 Works on VLC, Kodi, Android TV, and IPTV apps.
 
 ✅ Updated regularly  
